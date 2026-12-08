@@ -1,5 +1,7 @@
 # Electronic Visa System Operations
 
+![Electronic visa platform](electronic-visa-platform.jpg)
+
 Professional experience supporting the operation and continuity of an electronic visa platform.
 
 ## My Role
